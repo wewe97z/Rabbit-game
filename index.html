@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>اصطياد الأرنب الشجاع | @we_we97</title>
+  <link rel="stylesheet" href="https://public.codepenassets.com/css/reset-2.0.min.css">
+<link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+
+<div id="world"></div>
+
+<div id="gameoverInstructions">انتهت اللعبة</div>
+
+<div id="dist">
+  <div class="label">المسافة</div>
+  <div id="distValue">000</div>
+</div>
+
+<div id="instructions">
+  انقر للقفز 
+  <span class="lightInstructions"> — احصل على الجزر / تجنب القنافذ</span>
+</div>
+
+<script src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r80/three.js'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/gsap/1.19.0/TweenMax.min.js'></script>
+<script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/264161/OrbitControls.js'></script><script  src="./script.js"></script>
+<!-- زر الإنستقرام -->
+<a id="instaBtn" href="https://www.instagram.com/we_we97" target="_blank" rel="noopener noreferrer">
+  تابعنا على الإنستقرام
+</a>
+
+<!-- زر الإنستقرام -->
+<a id="instaBtn" href="https://www.instagram.com/we_we97" target="_blank" rel="noopener noreferrer">
+  تابعنا على الإنستقرام
+</a>
+
+<style>
+#instaBtn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  z-index: 9999;
+  background: #dc5f45;          /* لون النصوص البرتقالي */
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 25px;
+  font-family: 'Cairo', sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,.25);
+  transition: transform .2s;
+}
+#instaBtn:hover {
+  transform: scale(1.05);
+}
+
+</style>
+</body>
+</html>
